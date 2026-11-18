@@ -1,0 +1,19 @@
+header
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 100px;
+
+    border: 0px solid;
+    border-radius: 8px;
+    padding-bottom: 10px;
+    background-color: #f4e9d8;
+    font-family: 'Playfair Display', serif;
+}
+
+#MANTILOGOimg
+{
+    margin-right: 300px;
+    width: 6%;
+}

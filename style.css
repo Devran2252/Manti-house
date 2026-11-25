@@ -1,3 +1,8 @@
+body
+{
+    background-color: #f8f4ed;
+}
+
 header
 {
     display: flex;
@@ -5,7 +10,6 @@ header
     justify-content: center;
     gap: 100px;
 
-    border: 0px solid;
     padding-bottom: 10px;
     padding-top: 10px;
     background-color: #f4e9d8;
@@ -38,10 +42,22 @@ nav
     padding-top: 50px;
 }
 
+nav p
+{
+    margin-top: 0px;
+}
+
+nav h1
+{
+    font-size: 60px;
+    color: #3b261b;
+    margin-bottom: 10px;
+}
+
 .rubrik
 {
     margin-left: 200px;
-    margin-bottom: 50px;
+    margin-bottom: 20px;
 }
 
 #textpårubrik
@@ -57,5 +73,33 @@ nav
     color: #f4e9d8;
     text-decoration: none;
     border-radius: 20px;
-
 }
+
+main
+{
+    width: 450px;
+    margin-left: 40px;
+}
+
+main a
+{
+    display: inline-block; /* Ger en liten mellanrum mellan länken och texten. */
+    border: 2px solid #b5a99a;
+    border-radius: 20px;
+    padding: 10px 20px;  /* 20px ser till att bredda ut länken så att den får utrymme. */
+    text-decoration: none;
+    color: black;
+}
+
+main p
+{
+    margin-top: 0px;
+}
+
+main h2
+{
+    font-size: 50px;
+    color: #3b261b;
+    margin-bottom: 10px;
+}
+

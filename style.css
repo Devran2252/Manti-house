@@ -154,7 +154,7 @@ main h2
 
 .kort p 
 {
-    margin: 0; /* gör så att att texten under rubriken inte får någon margin. */
+    margin: 0; /* gör så att att texten under rubriken inte får någon margin.*/
 }
 
 #Köttfärsimg
@@ -176,4 +176,82 @@ main h2
 {
     width: 90px;
 }
+
+
+h5
+{
+    font-size: 34px;
+    justify-self: center;
+    color: #3b261b;
+    margin-bottom: 0;
+}
+
+h6
+{
+    font-size: 25px;
+    margin-bottom: 0;
+    margin-left: 265px;
+}
+
+section ol
+{
+    width: 200px;
+}
+
+.kayseri
+{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#kayseriimg
+{
+    width: 250px;
+    border-radius: 20px;
+}
+
+.sinop
+{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#sinopimg
+{
+    border-radius: 25px;
+}
+
+.tepsi
+{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#tepsiimg
+{
+    border-radius: 25px;
+}
+
+.bildning
+{
+    display: flex;
+    gap: 40px;
+    margin-left: 40px;
+}
+
+.bildning h6
+{
+    margin-left: 0;
+}
+
+#sinopimg, #tepsiimg, #kayseriimg
+
+{
+    width: 260px;
+}
+
+
 

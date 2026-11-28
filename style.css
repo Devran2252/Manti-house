@@ -1,6 +1,6 @@
 body
 {
-    background-color: #f8f4ed;
+    background-color: #f4e9d8;
 }
 
 header
@@ -16,12 +16,11 @@ header
     font-family: 'Playfair Display', serif;
 }
 
-.knappar
+header a
 {
-    display: flex;
-    flex-direction: row;
-    gap: 40px;
-    background-color: #f4e9d8;
+    text-decoration: none;
+    color: #3b261b;
+    padding-top: 8px;
 }
 
 #MANTILOGOimg
@@ -122,7 +121,7 @@ main h2
 
 .ing
 {
-    background-color: #f4e9d8;
+    background-color: #e8d9c0;
     border-radius: 25px;
     padding: 20px;
 }
@@ -193,6 +192,11 @@ h6
     margin-left: 265px;
 }
 
+section
+{
+    margin-bottom: 15px;
+}
+
 section ol
 {
     width: 200px;
@@ -251,6 +255,24 @@ section ol
 
 {
     width: 260px;
+}
+
+
+footer
+{
+    border: solid #43241a;
+    background-color: #43241a;
+    
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+footer a
+{
+   text-decoration: none; 
+   color: #f4e9d8;
+   padding-top: 10px;
 }
 
 

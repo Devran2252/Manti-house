@@ -20,7 +20,7 @@ header a
 {
     text-decoration: none;
     color: #3b261b;
-    padding-top: 8px;
+    padding-bottom: 10px;
 }
 
 #MANTILOGOimg
@@ -48,7 +48,7 @@ nav p
 
 nav h1
 {
-    font-size: 60px;
+    font-size: 40px;
     color: #3b261b;
     margin-bottom: 10px;
 }
@@ -66,7 +66,7 @@ nav h1
 
 #receptknapp
 {
-    margin-left: 250px;
+    margin-left: 200px;
     border: 10px solid orange;
     background-color: orange;
     color: #f4e9d8;
@@ -183,6 +183,7 @@ h5
     justify-self: center;
     color: #3b261b;
     margin-bottom: 0;
+    margin-left: 50px;
 }
 
 h6
@@ -206,7 +207,7 @@ section ol
 {
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: 5px;
 }
 
 #kayseriimg
@@ -219,12 +220,13 @@ section ol
 {
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: 5px;
 }
 
 #sinopimg
 {
     border-radius: 25px;
+    margin-top: 10px;
 }
 
 .tepsi
@@ -242,8 +244,8 @@ section ol
 .bildning
 {
     display: flex;
-    gap: 40px;
-    margin-left: 40px;
+    gap: 25px;
+    margin-left: 10px;
 }
 
 .bildning h6
@@ -254,9 +256,13 @@ section ol
 #sinopimg, #tepsiimg, #kayseriimg
 
 {
-    width: 260px;
+    width: 150px;
 }
 
+ol,li
+{
+    font-size: 12px;
+}
 
 footer
 {
